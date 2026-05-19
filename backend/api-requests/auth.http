@@ -1,0 +1,6 @@
+### Register User
+POST http://localhost:3000/api/auth/register
+
+
+### Login User
+POST http://localhost:3000/api/auth/login
